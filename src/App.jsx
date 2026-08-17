@@ -7,7 +7,7 @@ import Projeto from "./pages/Projeto"
 
 function App() {
   return (
-    <BrowserRouter basename="/~mghs">
+    <BrowserRouter basename="/atividade-react">
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/sobre" element={<Sobre />} />
