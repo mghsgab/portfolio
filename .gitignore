@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Nomes de clientes, só no computador
+CLAUDE.local.md

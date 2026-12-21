@@ -1,16 +1,38 @@
-# React + Vite
+# Portfólio · Maria Gabriela
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site pessoal feito com React + Vite. Endereço oficial: **cin.ufpe.br/~mghs**. O GitHub Pages fica como cópia de reserva.
 
-Currently, two official plugins are available:
+## Rodar no computador
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+## Onde mexer
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| O que | Arquivo |
+| --- | --- |
+| Projetos, textos dos cards e pastas | `src/data/projetos.js` |
+| Capas dos projetos (1200 × 800, `.webp`) | `src/assets/projetos/` |
+| Foto | `src/assets/maria-gabriela.webp` |
+| Trajetória do Sobre | `src/data/sobre.js` |
+| Topo, sobre e contato | `src/components/` |
+| Cores, fontes e estilos | `src/styles.css` |
 
-## Expanding the ESLint configuration
+Para adicionar um projeto, coloque a capa em `src/assets/projetos/nome.webp` e um item novo na pasta certa em `projetos.js`, usando `capa('nome')`. Cada card segue a ficha rápida: **o quê**, **meu papel** e **entrega**. Nos projetos de desenvolvimento, `stack` mostra as linguagens em destaque. Para esconder um projeto sem apagar, use `oculto: true`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+As regras completas (identidade, conteúdo, acessibilidade) estão no `CLAUDE.md`.
+
+## Publicar
+
+```bash
+npm run build
+```
+
+O build usa caminhos relativos (`base: './'`), então a mesma pasta `dist/` funciona nos dois endereços:
+
+- **GitHub Pages:** automático. Todo push na `main` roda `.github/workflows/deploy.yml`.
+- **cin.ufpe.br/~mghs:** copie o **conteúdo** de `dist/` para a pasta da sua página pessoal no CIn (a que responde por `~mghs`, normalmente `public_html`).
+
+O site é uma página só, então não precisa de configuração de rotas no servidor.
